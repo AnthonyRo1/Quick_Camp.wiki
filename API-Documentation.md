@@ -12,9 +12,11 @@ The [campsites] API allows a logged in user to receive/update [campsite] data
 ***
 ## [Bookings] API
 * A logged in user should have access to all bookings 
- * `GET /api/users/:id/bookings`
+ * `GET /api/bookings`
 * A logged in user should be able to create a booking 
- * `POST /api/spots/:id/bookings`
+ * `POST /api/bookings`
+ * `DELETE /api/bookings/:bookingId`
+ *`PUT /api/bookings/:bookingId`
 
 
 ## [Reviews] API 
