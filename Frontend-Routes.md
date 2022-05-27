@@ -1,30 +1,47 @@
 ## Login
  * A user is directed to the login page upon directing to our website 
    * `GET /login`
+
 ## Signup 
  * A user is directed to the login page, and has the option to sign up if the user does not have an account. 
    * `GET /signup`
-## Spots 
- * Upon a user logging in or signing up, they are directed to the home page, which displays all of the currently available spots for stay.
-   * `GET /spots`
- * A user should be able to view a selected spot. 
-   * `GET /spots/:spotId`
- * A user who would like to host a campsite can do so by posting a new campsite. 
-   * `POST /spots/new`
- * A user who has posted a spot available for stay can delete that spot. 
-   * `DELETE /spots/:spotId`
+
+## User Profile 
+ * `/profile/:id` 
+   * Displays information about the user's profile with options to paths such as `profile/bookings` (seen below in Bookings).
+   
+## Spots
+ * `GET /spots`
+   * Displays all of the campsites when a user logs in 
+ * `GET /spots/:id`
+   * A user can select a campsite, which links them to that campsite page.
+   * Clicking on this link makes a fetch request to: `GET api/spots/:spotId`
+   * Deleting campsite would make a fetch request to: `DELETE api/spots/:spotId`
+   * Updating campsite would make a fetch request to: `PUT api/spots/:spotId`
+
+***
 
 ## Bookings
- * If a user decides to book a stay, they should be able to navigate to the form which allows them to submit a booking
-   * `GET /spots/:spotId/bookings`
-* A user should be able to view their current bookings. 
-   * `GET /profile/:id/bookings`
-* A user can delete their booking within a time frame.
-   * `DELETE /bookings/:bookingId`
+* `GET /spots/bookings` 
+ * Directs the user to the bookings page.
+ * When the user submits a booking, a fetch request is made to `POST /api/bookings`
+* `GET /profile/bookings`
+ * Directs the user to view current bookings
+ * This action makes a fetch request to `/api/bookings`
+ * A user can delete a current booking at this path which makes a fetch request to `DELETE /api/bookings/:bookingId`
+ * A user can update booking information which makes a fetch request to `PUT /api/bookings/:bookingId`
+* `GET /profile/bookings/:bookingId`
+  * A user can view a selected booking within the profile page
+  * This action makes a fetch request to `/api/bookings/:bookingId`
+
+
+***
+
 ## Reviews 
- * A user can submit a review on a spot they have stayed at. 
-   * `POST /spots/:spotId/reviews`
- * A user can edit a review. 
-   * `PUT /spots/:spotId/reviews/:reviewId`
- * A user can delete a review 
-   * `DELETE /spots/:spotId/reviews/:reviewId` 
+ * `GET /posts/reviews`
+   * This directs the user to view all of the reviews for a selected campsite.
+   * This action makes a fetch request to `GET /api/reviews`
+ * `Get /posts/reviews/:reviewId` 
+   * A user can select a single review, if the user is the owner of the review, they can edit/delete the review.
+   * This action makes a fetch request to `GET /api/reviews/:reviewId` 
+   * Deleting the review makes a fetch request to `DELETE /api/review/:reviewId`
