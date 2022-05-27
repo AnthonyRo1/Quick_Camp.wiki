@@ -17,7 +17,7 @@ The [campsites] API allows a logged in user to receive/update campsite data
 * A logged in user should be able to create a booking 
  * `POST /api/bookings`
  * `DELETE /api/bookings/:bookingId`
- *`PUT /api/bookings/:bookingId`
+ * `PUT /api/bookings/:bookingId`
 
 
 ## Reviews API 
