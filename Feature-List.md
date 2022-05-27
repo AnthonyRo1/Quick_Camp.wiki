@@ -13,3 +13,7 @@
  * Logged in users can UPDATE their booking if they chosen time frame changes. 
  * Logged in users can GET all of the booking information by navigating to current bookings. 
  * Logged in users can DELETE current bookings within a timeframe. 
+## 4. Reviews 
+ * Logged in users can create a review for a spot that they have stayed at. 
+ * Logged in users can edit posted reviews.
+ * Logged in users can delete posted reviews. 
