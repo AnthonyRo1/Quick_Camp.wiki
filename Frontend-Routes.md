@@ -23,16 +23,16 @@
 
 ## Bookings
 * `GET /spots/bookings` 
- * Directs the user to the bookings page.
+ * Directs the user to the bookings page which a user can then submit a booking.
  * When the user submits a booking, a fetch request is made to `POST /api/bookings`
 * `GET /profile/bookings`
- * Directs the user to view current bookings
+ * Directs the user to view their currently active bookings.
  * This action makes a fetch request to `/api/bookings`
- * A user can delete a current booking at this path which makes a fetch request to `DELETE /api/bookings/:bookingId`
- * A user can update booking information which makes a fetch request to `PUT /api/bookings/:bookingId`
 * `GET /profile/bookings/:bookingId`
-  * A user can view a selected booking within the profile page
-  * This action makes a fetch request to `/api/bookings/:bookingId`
+  * A user can view a selected booking within their profile page, giving them access to actions such as editing, deleting, and updating bookings.
+  * This action makes a fetch request to `GET /api/bookings/:bookingId`
+  * A user can delete a current booking at this path which makes a fetch request to `DELETE /api/bookings/:bookingId`
+  * A user can update booking information which makes a fetch request to `PUT /api/bookings/:bookingId`
 
 
 ***
@@ -44,4 +44,4 @@
  * `Get /posts/reviews/:reviewId` 
    * A user can select a single review, if the user is the owner of the review, they can edit/delete the review.
    * This action makes a fetch request to `GET /api/reviews/:reviewId` 
-   * Deleting the review makes a fetch request to `DELETE /api/review/:reviewId`
+   * Deleting the review (if the user is an owner of the review) makes a fetch request to `DELETE /api/review/:reviewId`
