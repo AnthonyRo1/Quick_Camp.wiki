@@ -1,7 +1,7 @@
 
 ***
 
-## [Campsites] API  
+## Campsites API  
 The [campsites] API allows a logged in user to receive/update campsite data
 * A logged in user can view all campsites. 
  * `GET /api/spots`
