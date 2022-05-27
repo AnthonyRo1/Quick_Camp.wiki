@@ -1,1 +1,1 @@
-![hipCampCloneDBSchema](https://user-images.githubusercontent.com/59547636/170744451-28a24e73-6d0a-4798-a1ff-11557fb2baed.JPG)
+![updatedDBSchema](https://user-images.githubusercontent.com/59547636/170789050-2be7653c-87b3-473b-ab8c-e7894260f6d1.JPG)
