@@ -39,7 +39,7 @@
 
 ## Reviews 
  * `GET /posts/reviews`
-   * This directs the user to view all of the reviews for a selected campsite.
+   * When a user navigates to a selected campsite page, they can view the reviews for that campsite, which directs them to this path. 
    * This action makes a fetch request to `GET /api/reviews`
  * `Get /posts/reviews/:reviewId` 
    * A user can select a single review, if the user is the owner of the review, they can edit/delete the review.
