@@ -13,6 +13,7 @@
 ## Spots
  * `GET /spots`
    * Displays all of the campsites when a user logs in 
+   * Since a user can also be an owner of a campsite posting, below are additional fetch requests made at this path for actions such as deleting, updating, and posting campsites. 
  * `GET /spots/:id`
    * A user can select a campsite, which directs them to that campsite's page.
    * Clicking on this link makes a fetch request to: `GET api/spots/:spotId`
