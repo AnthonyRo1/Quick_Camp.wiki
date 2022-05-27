@@ -19,6 +19,9 @@
    * Clicking on this link makes a fetch request to: `GET api/spots/:spotId`
    * Deleting campsite would make a fetch request to: `DELETE api/spots/:spotId`
    * Updating campsite would make a fetch request to: `PUT api/spots/:spotId`
+ * `GET `/spots/new` 
+   * A user can make a new campsite posting for others to stay at. When navigating to this path the user is prompted to submit a form.
+   * Submitting this form makes a fetch request to `POST /api/spots`
 
 ***
 
