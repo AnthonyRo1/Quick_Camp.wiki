@@ -1,11 +1,15 @@
 ## 1. User Creation 
- * Users should be able to sign up, log in, and sign out. 
- * Users should be able to demo the website without having to create an account. 
- * Users should be able to visit other pages, refresh the page, and view content dynamically while remaining logged in via authentication. 
- * Users should be directed to the main content on the website after logging in. 
-## 2. Reviews, Bookings, And Displaying Content
- * This website consists of being able to view, edit, post, and review content. 
- * When a user logged in, they should have access to the 'camping spots' available in their area/total camping spots. 
- * A user can host a camping spot, they should be able to navigate to the portion of the website that allows them to post a camping spot. 
- * A user can view filtered versions of the content, such as camping spots in their area, number of guests allowed, check in/check out dates, they should be able to do so via a form. 
- * A user can review a selected campsite by navigating to a campsite and posting a review. 
+ * Logged in Users should be able to sign up, log in, and sign out. 
+ * Logged in Users should be able to demo the website without having to create an account. 
+ * Logged in Users should be able to visit other pages, refresh the page, and view content dynamically while remaining logged in via authentication. 
+ * Logged in Users should be directed to the main content on the website after logging in. 
+## 2. Spots 
+ * Logged in Users who have the ability to host spots can POST spots available for stay. 
+ * Logged in Users can view (GET) all of the spots available for stay upon logging in. 
+ * Logged in Users who have posted spots available for stay can UPDATE their posts. 
+ * Logged in Users who have posted spots available for stay can DELETE their posts as long as any bookings are not currently in place. 
+## 3. Bookings 
+ * Logged in users can book a stay at a chosen spot by submitting a form (POST).
+ * Logged in users can UPDATE their booking if they chosen time frame changes. 
+ * Logged in users can GET all of the booking information by navigating to current bookings. 
+ * Logged in users can DELETE current bookings within a timeframe. 
