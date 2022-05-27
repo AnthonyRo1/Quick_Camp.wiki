@@ -14,7 +14,7 @@
  * `GET /spots`
    * Displays all of the campsites when a user logs in 
  * `GET /spots/:id`
-   * A user can select a campsite, which links them to that campsite page.
+   * A user can select a campsite, which directs them to that campsite's page.
    * Clicking on this link makes a fetch request to: `GET api/spots/:spotId`
    * Deleting campsite would make a fetch request to: `DELETE api/spots/:spotId`
    * Updating campsite would make a fetch request to: `PUT api/spots/:spotId`
