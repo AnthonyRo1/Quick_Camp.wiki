@@ -22,6 +22,9 @@ The [campsites] API allows a logged in user to receive/update campsite data
 
 ## Reviews API 
 * A logged in user should be able to view all reviews for a spot. 
- * `GET /api/spots/:id/reviews` 
+ * `GET /api/reviews` 
 * A logged in user should be able to create a review on  spot 
- * `POST /api/spots/:id/reviews` 
+ * `POST /api/reviews` 
+* A logged in user who owns/created a review should be able to edit, update, or delete a review.
+ * `DELETE /api/reviews/:reviewId`
+ * `PUT /api/reviews/:reviewId`
