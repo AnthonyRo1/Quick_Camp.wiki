@@ -1,1 +1,1 @@
-Welcome to the draft_project_starter wiki!
+Welcome to the QuickCamp wiki! Get in touch with nature by discovering camping spots tailored to you!
